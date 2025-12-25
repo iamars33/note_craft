@@ -1,0 +1,11 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:note_craft/core/services/service_locator/injection_container.dart';
+import 'package:note_craft/src/auth/presentation/views/sign_in_screen.dart';
+import 'package:note_craft/src/auth/presentation/views/sign_up_screen.dart';
+import 'package:note_craft/src/dashboard/presentation/views/dashboard.dart';
+import 'package:note_craft/src/home/presentation/views/home_screen.dart';
+import 'package:note_craft/src/notes/domain/entities/note.dart';
+import 'package:note_craft/src/notes/presentation/views/new_and_edit_note_screen.dart';
+import '../../../src/auth/presentation/bloc/auth_bloc.dart';
+part 'router.main.dart';
